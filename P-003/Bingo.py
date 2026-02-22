@@ -42,10 +42,8 @@ def main():
 
 play = 'y'
 while play == "y":
-
-    play = input("Do you like play again?? (y/n)")
-if play:
     main()
+    play = input("Do you like play again?? (y/n)")
 else :
     print('')
     print("*************")
